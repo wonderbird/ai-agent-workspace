@@ -23,8 +23,11 @@
 # directories; list every project-scope skill here. User-scope skills live
 # outside the repository and need no entry.
 .agents
+.claude/skills/commit
 .claude/skills/fix-problem
 .claude/skills/flow-consultant
+.claude/skills/format-markdown
+.claude/skills/record-findings
 
 # Oh My OpenAgent (OMO) — per-session agent state, e.g. run-continuation/.
 # Upstream ignores the contents of this directory and whitelists only durable
