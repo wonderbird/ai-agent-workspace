@@ -1,6 +1,7 @@
 # Project Instructions for AI Agents
 
-<!-- markdownlint-disable MD013 MD022 MD025 MD031 MD032 MD034 --><!-- BEGIN BEADS INTEGRATION v:1 profile:minimal hash:1105d646 -->
+<!-- markdownlint-disable MD013 MD022 MD025 MD031 MD032 MD034 -->
+<!-- BEGIN BEADS INTEGRATION v:1 profile:minimal hash:1105d646 -->
 ## Beads Issue Tracker
 
 This project uses **bd (beads)** for issue tracking. Run `bd prime` to see full workflow context and commands.
