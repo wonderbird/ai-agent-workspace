@@ -10,14 +10,6 @@
       "scope": "project"
     },
     {
-      "name": "record-findings",
-      "tools": [
-        "cc",
-        "codex"
-      ],
-      "scope": "project"
-    },
-    {
       "name": "fix-problem",
       "tools": [
         "cc",
@@ -26,7 +18,7 @@
       "scope": "project"
     },
     {
-      "name": "flow-consultant",
+      "name": "format-markdown",
       "tools": [
         "cc",
         "codex"
@@ -34,7 +26,15 @@
       "scope": "project"
     },
     {
-      "name": "format-markdown",
+      "name": "record-findings",
+      "tools": [
+        "cc",
+        "codex"
+      ],
+      "scope": "project"
+    },
+    {
+      "name": "task-tracking-bd",
       "tools": [
         "cc",
         "codex"
